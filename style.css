@@ -1,0 +1,222 @@
+body {
+    background-color: black;
+    color: white;
+}
+
+/* NAVBAR */
+.nav {
+    background-color: black;
+    color: white;
+    height: 120px;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    left: 0;
+}
+
+.box {
+    display: flex;
+    margin-left: 20px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 20px;
+}
+
+.head {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.head a {
+    padding: 20px;
+    color: white;
+    text-decoration: none;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+.bor a {
+    border: 1px solid white;
+    padding: 10px 20px;
+    border-radius: 20px;
+}
+
+#col {
+    background-color: orangered;
+}
+
+.image {
+    overflow: hidden;
+    margin: 0;
+    padding-top: 120px;
+    width: 100%;
+}
+
+.black {
+    background-color: black;
+    color: white;
+    text-align: center;
+}
+
+#cap {
+    font-size: 40px;
+    margin: 0;
+}
+
+#low {
+    font-size: 20px;
+    margin: 0;
+    color: gainsboro;
+}
+
+
+/* PRODUCT SECTIONS */
+.order {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 30px;
+}
+
+.one, .two, .three, .four {
+    text-align: center;
+}
+
+.one p, .two p, .three p, .four p {
+    border: 1px solid white;
+    border-radius: 20px;
+    padding: 10px;
+}
+
+
+/* CONTENT SECTIONS */
+.white {
+    background-color: black;
+    color: white;
+    text-align: center;
+    margin: 100px 0;
+}
+
+.side, .fais, .uff, .capa, .cop, .second, .poc, .copa {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+/* TEXT BLOCKS */
+#orange, #ok, #o, #x {
+    color: orangered;
+    font-size: 20px;
+}
+
+#size, #and, #a, #y {
+    font-size: 30px;
+    font-weight: bold;
+}
+
+#pad, #fom, #k, #l, #b, #c, #z, #q {
+    font-size: 18px;
+}
+
+.cor a, .act a, .bav a, #i, #r {
+    color: white;
+    font-size: 20px;
+    text-decoration: none;
+    border: 1px solid white;
+    border-radius: 20px;
+    padding: 10px 20px;
+}
+
+
+/* IMAGES */
+#k, #n, #m, #o {
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+}
+
+
+/* FOOTER */
+footer {
+    color: white;
+    background-color: black;
+    margin-top: 100px;
+    font-size: 22px;
+    text-align: center;
+    padding: 30px 0;
+}
+
+
+
+/* ------------------------------
+   📱 MOBILE RESPONSIVE FIXES
+   ------------------------------ */
+@media (max-width: 768px) {
+
+    .nav {
+        height: auto;
+        padding: 10px 0;
+        text-align: center;
+    }
+
+    .head a {
+        padding: 10px;
+        font-size: 16px;
+    }
+
+    #cap { font-size: 30px; }
+    #low { font-size: 18px; }
+
+    .order {
+        gap: 20px;
+    }
+
+    .white {
+        margin: 40px 0;
+    }
+
+    #size, #and, #a, #y {
+        font-size: 22px;
+    }
+
+    #pad, #fom, #k, #l, #b, #c {
+        font-size: 16px;
+    }
+
+    .cor a, .act a, .bav a, #i, #r {
+        font-size: 16px;
+        padding: 8px 16px;
+    }
+
+    footer {
+        font-size: 18px;
+    }
+}
+
+
+/* ------------------------------
+   📱 SMALL MOBILE (≤480px)
+   ------------------------------ */
+@media (max-width: 480px) {
+
+    .head {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    #cap { font-size: 26px; }
+    #low { font-size: 16px; }
+
+    #size, #and, #a, #y {
+        font-size: 20px;
+    }
+
+    .order {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    footer {
+        font-size: 16px;
+    }
+}
